@@ -1,11 +1,20 @@
 #### Table of Contents
 
+<details>
+  <summary>DEVELOPER</summary>
+
 - [Home](Home)
 - [Overview](Overview)
   - [Architecture](Architecture)
     - [State management](State-Management)
   - [Privacy and data collection](Privacy-and-data-collection)
   - [Product roadmap](Product-roadmap)
+
+</details>
+
+<details>
+  <summary>Menu</summary>
+
 - [Creating forms](Creating-forms)
   - [Quick start guide](Quick-Start-Guide)
   - [Using the Menu Bar](Side-Menu-Buttons)

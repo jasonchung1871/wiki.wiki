@@ -15,3 +15,21 @@
   </div>
 </a>
 
+
+Tab 1   | Tab 2   | Tab 3
+------- | ------- | -------
+Content | Content | Content
+
+
+<details>
+  <summary>Tab 1</summary>
+  
+  Content 1
+</details>
+
+<details>
+  <summary>Tab 2</summary>
+  
+  Content 2
+</details>
+

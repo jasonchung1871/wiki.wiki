@@ -17,3 +17,4 @@
   <img src="https://user-images.githubusercontent.com/87393930/234953810-f2697719-ff14-4b71-926d-b7cf0c53b7c8.png" alt="Image description">
 </a>
 
+<a href="mailto:recipient@example.com?subject=Image%20Attachment&body=Please%20see%20the%20attached%20image." target="_blank"><img src="image.jpg" alt="Alt text for image"></a>

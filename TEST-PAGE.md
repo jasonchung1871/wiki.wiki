@@ -13,3 +13,7 @@
 [![Group 1731](https://user-images.githubusercontent.com/87393930/234953810-f2697719-ff14-4b71-926d-b7cf0c53b7c8.png) ](https://github.com/jasonchung1871/wiki/wiki/Form-permissions)
 [![Group 1731](https://user-images.githubusercontent.com/87393930/234953810-f2697719-ff14-4b71-926d-b7cf0c53b7c8.png) ](https://github.com/jasonchung1871/wiki/wiki/Form-permissions)
 
+<a href="mailto:submit.digital@gov.bc.ca?subject=Subject%20Line&body=Body%20Text" target="_blank">
+  <img src="https://user-images.githubusercontent.com/87393930/234953810-f2697719-ff14-4b71-926d-b7cf0c53b7c8.png" alt="Image description">
+</a>
+

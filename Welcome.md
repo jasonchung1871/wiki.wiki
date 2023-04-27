@@ -6,8 +6,7 @@
   [![Group 1731](https://user-images.githubusercontent.com/87393930/234980474-16c92a7c-2735-46e6-8ef3-2eb2de55ae23.png) ](https://github.com/jasonchung1871/wiki/wiki/Form-permissions)
 
  [![Group 1731](https://user-images.githubusercontent.com/87393930/234980631-5f27e0b8-0108-40fe-aae7-9214c2558f87.png) ](https://teams.microsoft.com/l/channel/19%3a34b9d4b4deb54eebaa9be8bc1ccf02f7%40thread.tacv2/CHEFS?groupId=bef8086f-20c7-43a4-bd07-29ce764e818c&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc) 
-[![Group 1731](https://user-images.githubusercontent.com/87393930/234980786-544445aa-166c-4e77-bb62-9f644f6dd73b.png) ](https://github.com/jasonchung1871/wiki/wiki/Form-permissions)
-  [![Group 1731](https://user-images.githubusercontent.com/87393930/234980864-8934b750-2402-42ca-8202-4882bd6f3d5c.png) ](https://github.com/jasonchung1871/wiki/wiki/Form-permissions)
+[![Group 1731](https://user-images.githubusercontent.com/87393930/234980786-544445aa-166c-4e77-bb62-9f644f6dd73b.png) ](https://github.com/jasonchung1871/wiki/wiki/Form-permissions)[![Group 1731](https://user-images.githubusercontent.com/87393930/234980864-8934b750-2402-42ca-8202-4882bd6f3d5c.png) ](https://github.com/jasonchung1871/wiki/wiki/Form-permissions)
 
  ## CONTACT US
 [![Group 1731](https://user-images.githubusercontent.com/87393930/234981371-a620769c-7134-48b8-a86d-0e95c8013e5f.png) ](https://teams.microsoft.com/l/channel/19%3a34b9d4b4deb54eebaa9be8bc1ccf02f7%40thread.tacv2/CHEFS?groupId=bef8086f-20c7-43a4-bd07-29ce764e818c&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc)

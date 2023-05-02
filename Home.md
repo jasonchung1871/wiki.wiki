@@ -45,3 +45,5 @@ Do you have a feature request for CHEFS? Post your ideas, leave a comment or vot
 
 ## Contact us
 You also can reach out to the CHEFS team directly at [submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca).
+
+

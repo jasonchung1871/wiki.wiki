@@ -1,3 +1,7 @@
+<p style="background-color: #f0f0f0;">This is a paragraph with a light gray background color.</p>
+
+
+
 #### Table of Contents
 
 * [Home](Home)
@@ -33,3 +37,4 @@
   * [Examples of CHEFS forms and features](Examples-of-CHEFS-forms-and-features)
 </details>
 
+![image](https://user-images.githubusercontent.com/87393930/235804483-1622c218-6a16-4aa2-865a-1b7b64b35096.png)

@@ -1,4 +1,3 @@
-<p style="background-color: #f0f0f0;">This is a paragraph with a light gray background color.</p>
 
 
 

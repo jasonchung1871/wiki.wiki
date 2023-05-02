@@ -1,31 +1,35 @@
 #### Table of Contents
 
-[Home](Home)
+* [Home](Home)
 
-[About CHEFS](About-CHEFS)
+* [About CHEFS](About-CHEFS)
 
-[Roadmap](Product-Roadmap)
+* [Roadmap](Product-Roadmap)
+
+* [CHEFS Capabilities](CHEFS-Capabilities) 
+  * [Architecture & State Management](Architecture-&-State-Management) 
+  * [CHEFS functionalities](CHEFS-functionalities) 
+  * [Form Management](Form-Managemet) 
+  * [Data Management](Data-Management) 
+  * [CHEFS Notifications](CHEFS-Notifications) 
+
+* [CHEFS Components](CHEFS-Components) 
+  * [Form Builder Components](Form-Builder-Components)
+  * [Custom Components](Custom-Components)
+  * [Examples of CHEFS forms and features](Examples-of-CHEFS-forms-and-features)
+
+* [Developer](Developer) 
+  * [Local CHEFS Instance Setup](Local-CHEFS-Instance-Setup)
+  * [Pathfinder SSO client](Pathfinder-SSO-client)
+  * [Developer Additional Resources](Developer-Additional-Resources)
+
+
 
 <details>
-  <summary>Capabilities</summary>
+  <summary>CHEFS Components</summary><br>
 
-  * [Copy an existing submission](Copy-an-existing-submission)
-  * [Allow multiple draft upload](Allow-multiple-draft-upload)
-  * [Importing and exporting form designs](Importing-and-exporting-form-designs)
-  * [Schedule and Reminder notification](Schedule-and-Reminder-notification)
-  * [Download a submission with custom format (CDOGS)](Download-a-submission-with-custom-format-(CDOGS))
-  * [Printing from a browser](Printing-from-a-browser)
-  * [Restoring a deleted submission](Restoring-a-deleted-submission)
+  * [Form Builder Components](Form-Builder-Components)
+  * [Custom Components](Custom-Components)
+  * [Examples of CHEFS forms and features](Examples-of-CHEFS-forms-and-features)
 </details>
 
-<details>
-  <summary>Capabilities</summary>
-
-  * [Copy an existing submission](Copy-an-existing-submission)
-  * [Allow multiple draft upload](Allow-multiple-draft-upload)
-  * [Importing and exporting form designs](Importing-and-exporting-form-designs)
-  * [Schedule and Reminder notification](Schedule-and-Reminder-notification)
-  * [Download a submission with custom format (CDOGS)](Download-a-submission-with-custom-format-(CDOGS))
-  * [Printing from a browser](Printing-from-a-browser)
-  * [Restoring a deleted submission](Restoring-a-deleted-submission)
-</details>

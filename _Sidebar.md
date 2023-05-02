@@ -5,7 +5,6 @@
 - [Roadmap](Product-Roadmap)
 - [Capabilities](CHEFS-Capabilities)
   - [Architecture & State Management](Architecture-&-State-Management) 
- 
     <details>
     <summary>CHEFS functionalities</summary>
 

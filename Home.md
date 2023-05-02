@@ -1,4 +1,4 @@
-[Common Hosted Form Service (CHEFS)](https://submit.digital.gov.bc.ca/app/) is a web-based application for creating web forms and managing collected data
+<span style="background-color: yellow">This text has a yellow background color</span>
 
 **On this page:**
 

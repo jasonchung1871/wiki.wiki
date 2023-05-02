@@ -19,6 +19,7 @@
 
   - <details>
       <summary>Click to expand</summary>
+
     * [Copy an existing submission](Copy-an-existing-submission)
     * [Allow multiple draft upload](Allow-multiple-draft-upload)
     * [Importing and exporting form designs](Importing-and-exporting-form-designs)

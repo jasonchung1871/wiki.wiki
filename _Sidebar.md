@@ -17,10 +17,6 @@
     * [Restoring a deleted submission](Restoring-a-deleted-submission)
   </details>
 
-
-
-
-
   - <details>
       <summary>Click to expand</summary>
     * [Copy an existing submission](Copy-an-existing-submission)

@@ -4,7 +4,7 @@
 - [About CHEFS](About-CHEFS)
 - [Roadmap](Product-Roadmap)
 
-- <details>
+<details>
     <summary>Capabilities</summary>
 
     * [Copy an existing submission](Copy-an-existing-submission)

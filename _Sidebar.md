@@ -1,8 +1,8 @@
 #### Table of Contents
 
-- [Home](Home)
-- [About CHEFS](About-CHEFS)
-- [Roadmap](Product-Roadmap)
+[Home](Home)
+[About CHEFS](About-CHEFS)
+[Roadmap](Product-Roadmap)
 
 <details>
     <summary>Capabilities</summary>

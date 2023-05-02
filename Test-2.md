@@ -7,8 +7,8 @@ graph TD
   E --> F(Phase 5)
   F --> G[End]
 
-  click A "https://github.com/jasonchung1871/wiki/wiki/Test-2/phase-0"
-  click B "https://github.com/jasonchung1871/wiki/wiki/Test-2/phase-1"
+  click A "https://github.com/bcgov/common-hosted-form-service/wiki/Product-roadmap/phase-0"
+  click B "https://github.com/bcgov/common-hosted-form-service/wiki/Product-roadmap/phase-1"
   click C "https://example.com/phase-2"
   click D "https://example.com/phase-3"
   click E "https://example.com/phase-4"

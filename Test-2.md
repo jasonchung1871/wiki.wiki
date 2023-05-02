@@ -7,7 +7,7 @@ graph TD
   E --> F(Phase 5)
   F --> G[End]
 
-  click A "https://github.com/bcgov/common-hosted-form-service/wiki/Product-roadmap-0"
+  click A "content for this page-0"
   click B "https://example.com/phase-1"
   click C "https://example.com/phase-2"
   click D "https://example.com/phase-3"
